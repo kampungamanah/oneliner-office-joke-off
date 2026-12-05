@@ -38,7 +38,7 @@ ok: 110 characters -> /output/entry.txt
 
 ## Contest
 
-Entered in [The One-Sentence Office Joke-Off](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+Entered in [The One-Sentence Office Joke-Off](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 on make.fun, where entries meet head to head in blind rounds and an AI
 judge scores humor first, then originality, then clarity.
 
